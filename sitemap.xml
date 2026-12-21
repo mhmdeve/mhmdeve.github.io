@@ -2,5 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mhmdeve.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
   <url><loc>https://mhmdeve.github.io/routerpassview-rust/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mhmdeve.github.io/windirstat-rust/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mhmdeve.github.io/TileGGUF/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mhmdeve.github.io/vfs495-driver/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mhmdeve.github.io/ShareCast/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mhmdeve.github.io/private_space/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mhmdeve.github.io/linuxfo/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mhmdeve.github.io/APK-Easy-Tool/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
