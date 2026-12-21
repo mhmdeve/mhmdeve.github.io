@@ -1,30 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tracking Eyes in Html CSS</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Hamza Mushtaq (mhmdeve) — Android, Rust &amp; Embedded Developer</title>
+<meta name="description" content="Portfolio of Muhammad Hamza Mushtaq (mhmdeve): mechatronics engineer, Android custom ROM maintainer, Rust and embedded developer. Open-source projects: TileGGUF, vfs495-driver, RouterPassView Rust, ShareCast, Private Space, LinuxFo, APK Easy Tool.">
+<meta property="og:title" content="Muhammad Hamza Mushtaq (mhmdeve)">
+<meta property="og:description" content="Android, Rust, Linux drivers and embedded systems. Open-source projects and tools.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mhmdeve.github.io/">
+<link rel="canonical" href="https://mhmdeve.github.io/">
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--border:#30363d;--text:#e6edf3;--muted:#9aa7b4;--accent:#2dd4bf;--accent2:#38bdf8}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:960px;margin:0 auto;padding:48px 20px 64px}
+  header{text-align:center;padding:24px 0 8px}
+  .avatar{width:112px;height:112px;border-radius:50%;border:3px solid var(--accent)}
+  h1{font-size:2.1rem;margin:16px 0 4px}
+  .role{color:var(--accent);font-size:1.1rem;margin:0}
+  .bio{color:var(--muted);max-width:680px;margin:16px auto 0}
+  .links{margin:22px 0 8px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:9px 18px;border-radius:8px;background:var(--accent);color:#06251f;font-weight:600;text-decoration:none}
+  .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+  h2{font-size:1.4rem;margin:44px 0 6px;border-bottom:1px solid var(--border);padding-bottom:8px}
+  .sub{color:var(--muted);margin:0 0 18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+  .card h3{margin:0 0 6px;font-size:1.08rem}
+  .card h3 a{color:var(--accent2);text-decoration:none}
+  .card h3 a:hover{text-decoration:underline}
+  .card p{color:var(--muted);margin:0 0 12px;font-size:.95rem}
+  .tags{display:flex;gap:6px;flex-wrap:wrap}
+  .tag{font-size:.75rem;color:var(--accent);border:1px solid var(--border);border-radius:999px;padding:2px 9px}
+  .skills{display:flex;gap:8px;flex-wrap:wrap}
+  footer{margin-top:56px;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--border);padding-top:20px}
+  a{color:var(--accent2)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Muhammad Hamza Mushtaq","alternateName":"mhmdeve","url":"https://mhmdeve.github.io/","sameAs":["https://github.com/mhmdeve","https://loopguy.com"],"jobTitle":"Mechatronics Engineer & Software Developer","knowsAbout":["Android","Custom ROMs","Rust","Linux drivers","Embedded systems","ESP32"]}
+</script>
 </head>
 <body>
-    <div class="btn-container">
-        <div style="--a: 0;" class="btn-sensor sensor-n"></div>
-        <div style="--a: 45;" class="btn-sensor sensor-ne"></div>
-        <div style="--a: 90;" class="btn-sensor sensor-e"></div>
-        <div style="--a: 135;" class="btn-sensor sensor-se"></div>
-        <div style="--a: 180;" class="btn-sensor sensor-s"></div>
-        <div style="--a: 225;" class="btn-sensor sensor-sw"></div>
-        <div style="--a: 270;" class="btn-sensor sensor-w"></div>
-        <div style="--a: 315;" class="btn-sensor sensor-nw"></div>
-        <button class="btn-button">
-            <div class="btn-lid"></div>
-            <div class="btn-pupil"></div>
-        </button>
-        <button class="btn-button">
-            <div class="btn-lid"></div>
-            <div class="btn-pupil"></div>
-        </button>
+<div class="wrap">
+  <header>
+    <img class="avatar" src="https://github.com/mhmdeve.png" alt="Muhammad Hamza Mushtaq">
+    <h1>Muhammad Hamza Mushtaq</h1>
+    <p class="role">Mechatronics Engineer · Android · Rust · Embedded</p>
+    <p class="bio">I build Android apps and custom ROMs, Rust tools, Linux drivers and embedded systems.
+    Custom ROM maintainer (PixelPlusUI, Project Elixir), founder of <a href="https://loopguy.com">LoopGuy</a>,
+    and I publish most of my work as open source.</p>
+    <div class="links">
+      <a class="btn" href="https://github.com/mhmdeve">GitHub</a>
+      <a class="btn ghost" href="https://loopguy.com">LoopGuy</a>
+      <a class="btn ghost" href="#projects">Projects</a>
     </div>
+  </header>
 
+  <h2>Skills</h2>
+  <div class="skills">
+    <span class="tag">Android (Kotlin/Java)</span><span class="tag">Custom ROMs &amp; kernels</span>
+    <span class="tag">Rust</span><span class="tag">Linux drivers</span><span class="tag">Flutter</span>
+    <span class="tag">ESP32 / IoT</span><span class="tag">PHP / JavaScript</span><span class="tag">Reverse engineering</span>
+  </div>
+
+  <h2 id="projects">Open-source projects</h2>
+  <p class="sub">Selected projects — full list on <a href="https://github.com/mhmdeve?tab=repositories">GitHub</a>.</p>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://github.com/mhmdeve/TileGGUF">TileGGUF</a></h3>
+      <p>Maximum-efficiency GGUF inference in Rust: CPU, GPU, RAM and SSD combined in one adaptive scheduler, with a benchmark tool and localhost chat GUI.</p>
+      <div class="tags"><span class="tag">Rust</span><span class="tag">LLM inference</span><span class="tag">Apache-2.0</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/mhmdeve/vfs495-driver">vfs495-driver</a></h3>
+      <p>Native Linux driver for the Validity VFS495 fingerprint reader (HP EliteBook/ProBook/ZBook) as a libfprint TOD module, with a Rust setup GUI for enrollment.</p>
+      <div class="tags"><span class="tag">C</span><span class="tag">Rust</span><span class="tag">Linux driver</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/mhmdeve/routerpassview-rust">RouterPassView Rust</a></h3>
+      <p>Recover usernames, passwords and Wi-Fi keys from your own router's config backup. GUI + CLI, fully offline, verified on a real ZTE GM220-S. <a href="https://mhmdeve.github.io/routerpassview-rust/">Project page</a></p>
+      <div class="tags"><span class="tag">Rust</span><span class="tag">GUI + CLI</span><span class="tag">Apache-2.0</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/mhmdeve/ShareCast">ShareCast</a></h3>
+      <p>Android app to share and stream files over local Wi-Fi — browse, play and download from any device on the network, no cables or cloud.</p>
+      <div class="tags"><span class="tag">Android</span><span class="tag">Kotlin</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/mhmdeve/private_space">Private Space</a></h3>
+      <p>Android app that runs selected APKs inside an embedded BlackBox virtual runtime, keeping them isolated from the rest of the phone.</p>
+      <div class="tags"><span class="tag">Android</span><span class="tag">Virtualization</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/mhmdeve/linuxfo">LinuxFo</a></h3>
+      <p>Cross-distribution Linux system information centre: hardware, OS, resources, storage, sensors, camera, network and device diagnostics in one desktop app.</p>
+      <div class="tags"><span class="tag">Linux</span><span class="tag">Desktop</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/mhmdeve/APK-Easy-Tool">APK Easy Tool</a></h3>
+      <p>Maintaining the APK Easy Tool for decompiling, editing, recompiling and signing Android APKs (originally by evildog1).</p>
+      <div class="tags"><span class="tag">C#</span><span class="tag">Android tools</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://loopguy.com">LoopGuy</a></h3>
+      <p>My website: 96+ free browser-only tools, Android guides and articles — no sign-up, everything runs in your browser.</p>
+      <div class="tags"><span class="tag">Web</span><span class="tag">Tools</span></div>
+    </div>
+  </div>
+
+  <h2>Android community</h2>
+  <p class="sub">Custom ROM device maintainer for PixelPlusUI and Project Elixir, active on XDA Developers and Telegram,
+  sharing Android development tutorials and builds.</p>
+
+  <footer>
+    © 2026 Muhammad Hamza Mushtaq (mhmdeve) · <a href="https://github.com/mhmdeve">github.com/mhmdeve</a>
+  </footer>
+</div>
 </body>
 </html>
